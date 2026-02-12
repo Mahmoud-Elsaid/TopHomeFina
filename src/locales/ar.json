@@ -1,0 +1,20 @@
+{
+    "common": {
+        "search": "بحث",
+        "cart": "السلة",
+        "wishlist": "المفضلة",
+        "login": "تسجيل الدخول",
+        "register": "إنشاء حساب",
+        "logout": "تسجيل الخروج"
+    },
+    "categories": {
+        "furniture": "أثاث",
+        "lighting": "إضاءة",
+        "decor": "ديكور"
+    },
+    "products": {},
+    "materials": {},
+    "colors": {},
+    "descriptions": {},
+    "features": {}
+}
